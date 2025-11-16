@@ -1,68 +1,135 @@
 [
     {
         "id": 1,
-        "name": "5",
-        "desc": "5",
-        "contact": "5"
+        "type_id": 2,
+        "name": "高等数学教材",
+        "description": "同济大学第七版，保存完好，有少量笔记",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138001",
+        "email": "zhangsan@sjtu.edu.cn",
+        "作者": "同济大学数学系",
+        "出版社": "高等教育出版社",
+        "ISBN": "9787040396638",
+        "owner_id": null
     },
     {
         "id": 2,
-        "name": "6",
-        "desc": "6",
-        "contact": "6"
+        "type_id": 4,
+        "name": "二手笔记本电脑",
+        "description": "联想ThinkPad，性能良好，适合日常办公学习",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138002",
+        "email": "lisi@sjtu.edu.cn",
+        "品牌": "联想",
+        "型号": "ThinkPad E480",
+        "购买日期": "2020年",
+        "功能状态": "正常使用",
+        "owner_id": null
     },
     {
         "id": 3,
-        "name": "7",
-        "desc": "7",
-        "contact": "7"
+        "type_id": 1,
+        "name": "未开封零食大礼包",
+        "description": "网购多了，包含各种小零食，保质期充足",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138003",
+        "email": "wangwu@sjtu.edu.cn",
+        "保质期": "2025年6月",
+        "数量": "1箱",
+        "配料表": "详见包装",
+        "owner_id": null
     },
     {
         "id": 4,
-        "name": "8",
-        "desc": "8",
-        "contact": "8"
+        "type_id": 3,
+        "name": "工具箱套装",
+        "description": "家用工具箱，包含各种常用工具，很少使用",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138004",
+        "email": "zhaoliu@sjtu.edu.cn",
+        "品牌": "得力",
+        "使用年限": "2年",
+        "状态": "9成新",
+        "owner_id": null
     },
     {
         "id": 5,
-        "name": "9",
-        "desc": "9",
-        "contact": "9"
+        "type_id": 5,
+        "name": "冬季羽绒服",
+        "description": "波司登羽绒服，尺码偏大，只穿过几次",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138005",
+        "email": "sunqi@sjtu.edu.cn",
+        "尺码": "L码",
+        "材质": "90%白鸭绒",
+        "新旧程度": "9成新",
+        "owner_id": null
     },
     {
         "id": 6,
-        "name": "0",
-        "desc": "0",
-        "contact": "0"
+        "type_id": 2,
+        "name": "Python编程入门书籍",
+        "description": "《Python编程从入门到实践》，非常适合初学者",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138006",
+        "email": "zhouba@sjtu.edu.cn",
+        "作者": "Eric Matthes",
+        "出版社": "人民邮电出版社",
+        "ISBN": "9787115428028",
+        "owner_id": null
     },
     {
         "id": 7,
-        "name": "10",
-        "desc": "10",
-        "contact": "10"
+        "type_id": 6,
+        "name": "小书桌",
+        "description": "宜家小书桌，适合宿舍使用，搬宿舍了用不上",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138007",
+        "email": "wujiu@sjtu.edu.cn",
+        "材质": "木质",
+        "尺寸": "60cm x 40cm",
+        "新旧程度": "8成新",
+        "owner_id": null
     },
     {
         "id": 8,
-        "name": "1",
-        "desc": "1",
-        "contact": "1"
+        "type_id": 7,
+        "name": "彩色记号笔套装",
+        "description": "斑马双头记号笔，12色，几乎全新",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138008",
+        "email": "zhengshi@sjtu.edu.cn",
+        "品牌": "ZEBRA斑马",
+        "使用状态": "几乎全新",
+        "数量": "12支",
+        "owner_id": null
     },
     {
         "id": 9,
-        "name": "2",
-        "desc": "2",
-        "contact": "2"
+        "type_id": 4,
+        "name": "蓝牙耳机",
+        "description": "AirPods Pro，功能正常，盒子有点磨损",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138009",
+        "email": "liuyi@sjtu.edu.cn",
+        "品牌": "Apple",
+        "型号": "AirPods Pro",
+        "购买日期": "2021年",
+        "功能状态": "正常",
+        "owner_id": null
     },
     {
         "id": 10,
-        "name": "3",
-        "desc": "3",
-        "contact": "3"
-    },
-    {
-        "id": 11,
-        "name": "4",
-        "desc": "4",
-        "contact": "4"
+        "type_id": 1,
+        "name": "进口咖啡豆",
+        "description": "星巴克咖啡豆，未开封，保质期还有3个月",
+        "address": "上海交通大学闵行校区",
+        "phone": "13800138010",
+        "email": "chener@sjtu.edu.cn",
+        "保质期": "2025年3月",
+        "数量": "250g",
+        "配料表": "100%阿拉比卡咖啡豆",
+        "owner_id": 2,
+        "status": "已联系完成物品交易"
     }
 ]

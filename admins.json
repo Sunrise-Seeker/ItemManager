@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "1",
+        "name": "管理员",
+        "address": "1",
+        "phone": "1",
+        "email": "1"
+    },
+    {
+        "username": "2",
+        "password": "2",
+        "name": "2",
+        "address": "2",
+        "phone": "2",
+        "email": "2",
+        "id": 2
+    },
+    {
+        "username": "1",
+        "password": "1",
+        "name": "1",
+        "address": "1",
+        "phone": "1",
+        "email": "1",
+        "id": 3
+    }
+]

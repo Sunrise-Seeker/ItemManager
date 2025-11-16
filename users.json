@@ -1,0 +1,13 @@
+[
+    {
+        "username": "sunny",
+        "password": "1",
+        "name": "李嘉祥",
+        "address": "123",
+        "phone": "123456789",
+        "email": "123456789@qq.com",
+        "id": 2,
+        "approved": true,
+        "role": "user"
+    }
+]
